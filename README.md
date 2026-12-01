@@ -67,8 +67,8 @@
   <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=saumyamodi249&theme=radical&utcOffset=5.5">
 
   <!-- Additional GitHub Readme Stats -->
-  <img height="169em" src="https://github-readme-stats.vercel.app/api?username=saumyamodi249&theme=radical&hide_border=false&include_all_commits=false&count_private=false" alt="saumyamodi249" />
-  <img height="169em" src="https://github-readme-streak-stats.herokuapp.com/?user=saumyamodi249&theme=radical" alt="saumyamodi249" />
+  <img height="169em" src="https://github-stats-extended.vercel.app/api?username=saumyamodi249&theme=radical&show_icons=true" alt="GitHub Stats" />
+  <img height="169em" src="https://streak-stats.demolab.com/?user=saumyamodi249&theme=radical" alt="GitHub Streak" />
 
   <!-- Contribution Grid Snake Animation -->
   <picture>
