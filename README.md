@@ -61,20 +61,26 @@
 
 <!-- Pac-Man Contribution Graph -->
 
-## 🎮 Contribution Snake
+<!-- Pac-Man Contribution Graph -->
+
+<h2>🎮 Contribution Pac-Man</h2>
 
 <picture>
-    <source
-        media="(prefers-color-scheme: dark)"
-        srcset="https://raw.githubusercontent.com/saumyamodi249/saumyamodi249/output/pacman-contribution-graph-dark.svg">
-    <source
-        media="(prefers-color-scheme: light)"
-        srcset="https://raw.githubusercontent.com/saumyamodi249/saumyamodi249/output/pacman-contribution-graph.svg">
-    <img
-        alt="Pac-Man Contribution Graph"
-        src="https://raw.githubusercontent.com/saumyamodi249/saumyamodi249/output/pacman-contribution-graph.svg"
-        width="100%">
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/saumyamodi249/saumyamodi249/output/pacman-contribution-graph-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/saumyamodi249/saumyamodi249/output/pacman-contribution-graph.svg"
+  />
+  <img
+    alt="Pac-Man Contribution Graph"
+    src="https://raw.githubusercontent.com/saumyamodi249/saumyamodi249/output/pacman-contribution-graph.svg"
+    width="100%"
+  />
 </picture>
+
 
 
 
