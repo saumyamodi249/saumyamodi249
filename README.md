@@ -63,12 +63,11 @@
 
 <!-- Pac-Man Contribution Graph -->
 
-<h2>🎮 Contribution Pac-Man</h2>
 
 ## 🎮 Contribution Pac-Man
 
 <img
-  src="https://raw.githubusercontent.com/saumyamodi249/saumyamodi249/output/pacman-contribution-graph.svg"
+  src="https://raw.githubusercontent.com/saumyamodi249/saumyamodi249/output/pacman-contribution-graph-dark.svg"
   alt="Pac-Man Contribution Graph"
   width="100%"
 />
