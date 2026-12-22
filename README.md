@@ -19,8 +19,7 @@
 - 💻 Passionate about **JavaScript & TypeScript**
 - 🎨 Love crafting **modern UIs with Tailwind CSS & smooth animations**
 - 🛠️ Exploring **Frontend Development & Full-Stack Technologies**
-- 💡 Ask me about **React, TypeScript, JavaScript, Tailwind CSS, Ant Design**<br>
-  **& REST APIs**
+- 💡 Ask me about **React, TypeScript, JavaScript, Tailwind CSS, Ant Design & REST APIs**
 - 🚀 Fun fact: **Turning creative ideas into interactive web experiences**
 - 🌐 Always eager to **learn, build, collaborate & explore new technologies**
 
