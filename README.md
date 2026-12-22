@@ -16,12 +16,12 @@
 <!-- Personal details and animated pixel coder GIF on the right -->
 <img src="https://github.com/SankshipthShetty/SankshipthShetty/assets/99337968/2bd05422-3a3b-4d7c-94a1-7cdb584c09d7" width="300px" align="right" alt="Coding Animation" />
 
-- 💛 In love with **JavaScript & TypeScript**
-- 🎨 Love writing **Tailwind CSS & clean UI animations**
-- 🌱 Frontend & Full-Stack Web Developer
-- 💬 Ask me about **React, TypeScript, JavaScript, Tailwind CSS, Ant Design, APIs**
-- ⚡ Fun fact: **I build fast and obsess over dark-mode UIs**
-- 👁️ Looking for **open source contribution**
+- 💻 Passionate about **JavaScript & TypeScript**
+- 🎨 Love crafting **modern UIs with Tailwind CSS & smooth animations**
+- 🛠️ Exploring **Frontend Development & Full-Stack Technologies**
+- 💡 Ask me about **React, TypeScript, JavaScript, Tailwind CSS, Ant Design & REST APIs**
+- 🚀 Fun fact: **Turning creative ideas into interactive web experiences**
+- 🌐 Always eager to **learn, build, collaborate & explore new technologies**
 
 <br/>
 
