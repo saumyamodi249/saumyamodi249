@@ -1,30 +1,41 @@
-name: generate animation
+
+name: Generate Contribution Animations
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "0 0 * * *"
   workflow_dispatch:
   push:
     branches:
       - main
-      - master
+
+permissions:
+  contents: write
 
 jobs:
   generate:
-    permissions:
-      contents: write
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 20
+
     steps:
-      - name: generate github-contribution-grid-snake.svg
+      # Generate Pac-Man animation
+      - name: Generate Pac-Man
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: saumyamodi249
+          games: 'pacman'
+
+      # Generate Snake animation
+      - name: Generate Contribution Snake
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: saumyamodi249
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: push github-contribution-grid-snake.svg to the output branch
+      # Publish BOTH animations together
+      - name: Publish SVG animations
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
