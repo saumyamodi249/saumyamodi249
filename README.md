@@ -60,6 +60,9 @@
 
 
 <!-- Pac-Man Contribution Graph -->
+
+## 🎮 Contribution Snake
+
 <picture>
     <source
         media="(prefers-color-scheme: dark)"
