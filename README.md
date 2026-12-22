@@ -57,6 +57,16 @@
 
 <br>
 
+## 🎮 Contribution Games
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/saumyamodi249/saumyamodi249/output/pacman.svg"
+    alt="Pac-Man Contribution Graph"
+    width="100%"
+  />
+</p>
+
 <!-- GitHub Stats Section with alignment centered -->
 ## 📊 GitHub Stats:
 <div align="center">
