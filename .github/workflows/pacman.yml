@@ -9,10 +9,15 @@ on:
     branches:
       - main
 
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-animations
+  cancel-in-progress: false
+
 jobs:
   generate:
-    permissions:
-      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 20
 
@@ -20,13 +25,19 @@ jobs:
       - name: Generate Pac-Man graph
         uses: abozanona/pacman-contribution-graph@main
         with:
-          github_user_name: ${{ github.repository_owner }}
-          games: 'pacman'
+          github_user_name: saumyamodi249
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          games: "pacman"
 
-      - name: Publish SVG
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+      - name: Verify Pac-Man files
+        run: |
+          test -s dist/pacman-contribution-graph.svg
+          test -s dist/pacman-contribution-graph-dark.svg
+
+      - name: Publish Pac-Man SVG
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: output
+          keep_files: true
