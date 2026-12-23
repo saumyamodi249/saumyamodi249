@@ -12,30 +12,46 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: contribution-animations
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 20
 
     steps:
-      # Generate Pac-Man animation
+      - name: Prepare output directory
+        run: mkdir -p dist
+
       - name: Generate Pac-Man
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: saumyamodi249
-          games: 'pacman'
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          games: "pacman"
 
-      # Generate Snake animation
-      - name: Generate Contribution Snake
+      - name: Generate Snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: saumyamodi249
+          github_token: ${{ secrets.GITHUB_TOKEN }}
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      # Publish BOTH animations together
-      - name: Publish SVG animations
+      - name: Verify generated files
+        run: |
+          echo "Generated files:"
+          ls -lah dist
+
+          test -s dist/github-contribution-grid-snake.svg
+          test -s dist/github-contribution-grid-snake-dark.svg
+          test -s dist/pacman-contribution-graph.svg
+          test -s dist/pacman-contribution-graph-dark.svg
+
+      - name: Publish animations
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
