@@ -85,11 +85,28 @@
   <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=saumyamodi249&theme=radical">
   <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=saumyamodi249&theme=radical&utcOffset=5.5">
 
+
+</div>
+
+## 🧱 Contribution Breakout
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saumyamodi249/saumyamodi249/output/breakout-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saumyamodi249/saumyamodi249/output/breakout-contribution-graph.svg" />
+    <img alt="Breakout Contribution Graph" src="https://raw.githubusercontent.com/saumyamodi249/saumyamodi249/output/breakout-contribution-graph-dark.svg" width="100%" />
+  </picture>
+
+  <br/>
+
   <!-- Additional GitHub Readme Stats -->
   <img height="169em" src="https://github-stats-extended.vercel.app/api?username=saumyamodi249&theme=radical&show_icons=true" alt="GitHub Stats" />
   <img height="169em" src="https://streak-stats.demolab.com/?user=saumyamodi249&theme=radical" alt="GitHub Streak" />
+</div>
 
-  <!-- Contribution Grid Snake Animation -->
+## 🐍 Contribution Snake
+
+<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saumyamodi249/saumyamodi249/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saumyamodi249/saumyamodi249/output/github-contribution-grid-snake.svg" />

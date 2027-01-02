@@ -27,12 +27,14 @@ jobs:
         with:
           github_user_name: saumyamodi249
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          games: "pacman"
+          games: "pacman,breakout"
 
       - name: Verify Pac-Man files
         run: |
           test -s dist/pacman-contribution-graph.svg
           test -s dist/pacman-contribution-graph-dark.svg
+          test -s dist/breakout-contribution-graph.svg
+          test -s dist/breakout-contribution-graph-dark.svg
 
       - name: Publish Pac-Man SVG
         uses: peaceiris/actions-gh-pages@v4
